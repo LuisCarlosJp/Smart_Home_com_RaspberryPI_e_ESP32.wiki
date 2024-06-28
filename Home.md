@@ -3,6 +3,7 @@
 
 Este projeto visa desenvolver um sistema de monitoramento utilizando o sensor BMP280 para captura de dados meteorológicos (temperatura,pressão). Os dados serão transmitidos sem fio para um gateway, Heltec ESP32 LoRa, que os encaminhará para um servidor baseado em Raspberry Pi. A partir daí, os dados serão armazenados em um banco de dados InfluxDB e visualizados em tempo real através do Grafana, utilizando Node-RED para a integração e automação dos processos.
 
+![Smart-Home-Project-Overview](https://github.com/LuisCarlosJp/Smart_Home_com_RaspberryPI_e_ESP32/assets/95140960/2e743c86-9401-47d5-97aa-436e1c465660)
 
 ## **Componentes Principais**
 
@@ -23,5 +24,4 @@ Este projeto visa desenvolver um sistema de monitoramento utilizando o sensor BM
 - **Visualização em Tempo Real**: Grafana é configurado para acessar o InfluxDB e exibir dashboards com gráficos atualizados das condições ambientais.
 - **Alertas e Notificações**: Utilizando Node-RED, podem ser configurados alertas baseados em condições específicas dos dados, como valores extremos de temperatura.
 
-## **Arquitetura**
-![Smart-Home-Project-Overview](https://github.com/LuisCarlosJp/Smart_Home_com_RaspberryPI_e_ESP32/assets/95140960/2e743c86-9401-47d5-97aa-436e1c465660)
+
